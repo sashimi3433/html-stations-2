@@ -19,5 +19,19 @@
   "simple-git-hooks": {},
   "dependencies": {
     "http-server": "^14.1.1"
+  },
+  "resolutions": {
+    "axios": "0.36.0",
+    "braces": "3.0.3",
+    "**/browser-sync/qs": "6.2.7",
+    "engine.io": "6.6.13",
+    "lodash": "4.18.1",
+    "minimatch": "3.1.5",
+    "picomatch": "2.3.2",
+    "socket.io": "4.8.4",
+    "socket.io-client": "4.8.4",
+    "socket.io-parser": "4.2.7",
+    "ua-parser-js": "1.0.42",
+    "ws": "8.23.2"
   }
 }
